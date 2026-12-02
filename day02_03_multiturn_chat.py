@@ -22,6 +22,7 @@ def chat(messages, model="solar-mini-4", **settings):
     response.raise_for_status()
     result = response.json()
     return result
+    
 
 
 # [대화 기록] 면접관 설정(system)으로 대화를 시작합니다. 대화는 이 리스트에 쌓입니다
